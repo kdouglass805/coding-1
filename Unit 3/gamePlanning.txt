@@ -1,6 +1,5 @@
 I want to create a retro basketball game with physics like retro bowl. The objective of the game is
-# to win games, go to champions ships, increase salary, and hire anf fire staff, coaches, and trade players.
-# And also send them to free agency, increase attriubtes.
+# to win games, go to champions ships.
 
 A and D is to move left and right, W and s is to move up and down. If you double click
 # these buttons you can perform crossovers and moves. Space is to shoot, and time it like 2k. The mouse is used to press play exit out and navigate like usual. 
@@ -8,8 +7,7 @@ A and D is to move left and right, W and s is to move up and down. If you double
 # And lastly Q is used to steal the ball, E is used to block.
 
 I want to create a retro basketball game with physics like retro bowl. The objective of the game is
-# to win games, go to champions ships, increase salary, and hire anf fire staff, coaches, and trade players.
-# And also send them to free agency, increase attriubtes.
+# to win games, go to champions ships
 
 A and D is to move left and right, W and s is to move up and down. If you double click
 # these buttons you can perform crossovers and moves. Space is to shoot, and time it like 2k. The mouse is used to press play exit out and navigate like usual. 
